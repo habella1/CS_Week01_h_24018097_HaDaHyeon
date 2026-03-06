@@ -48,6 +48,7 @@
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             pictureBox1.Click += pictureBox1_Click;
+            pictureBox1.MouseEnter += pictureBox1_MouseEnter;
             // 
             // label1
             // 
@@ -120,6 +121,7 @@
             button3.Text = "사진 변경";
             button3.UseVisualStyleBackColor = false;
             button3.Click += button3_Click;
+            button3.MouseLeave += button3_MouseLeave;
             // 
             // Form1
             // 
