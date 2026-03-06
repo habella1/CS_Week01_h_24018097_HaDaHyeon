@@ -32,5 +32,15 @@ namespace MyBusinessCard
                 UseShellExecute = true
             });
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            pictureBox1.Image = Image.FromFile("C:\\Users\\ha-be\\OneDrive\\바탕 화면\\pic.png");
+        }
     }
 }
